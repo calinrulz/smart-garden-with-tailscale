@@ -1,0 +1,8 @@
+requests==2.31.0
+pytz==2024.1
+schedule==1.2.1
+pytesseract==0.3.10
+python-dotenv==1.0.1
+sdnotify==0.3.2
+# numpy, opencv, RPi.GPIO and spidev come from apt — do NOT add them here.
+# Compiling them via pip OOM-crashes the Pi Zero 2W (512MB RAM).
